@@ -1,15 +1,212 @@
-<!-- @format -->
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio | Maulana Imam Malik</title>
-  </head>
-  <body>
-    <center><h1>Sedang Dalam Perbaikan, Harap Bersabar</h1></center>
-    <center><img src="https://thumbs.gfycat.com/CoarseDeficientGeese-size_restricted.gif" alt="" /></center>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maulana Imam Malik — Odoo &amp; Backend Developer</title>
+  <meta name="description" content="Odoo and backend developer in Indonesia. Three years building Odoo 16–18 systems for automotive, healthcare, garment, media, energy and construction clients.">
+  <meta property="og:title" content="Maulana Imam Malik — Odoo &amp; Backend Developer">
+  <meta property="og:description" content="Three years building Odoo 16–18 systems.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f5f2ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141113" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top wrap">
+    <a class="mark" href="#" aria-label="Maulana Imam Malik, back to top">MIM<span>.</span></a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ───────────── Hero ───────────── -->
+    <section class="hero wrap">
+      <p class="eyebrow">Maulana Imam Malik · Odoo &amp; Backend Developer · Serang, Indonesia</p>
+      <h1>I build Odoo systems that fit the way a business <em>actually</em> works.</h1>
+      <p class="lead">Three years customizing Odoo 16 to 18 for automotive, healthcare, garment, media, energy and construction companies.</p>
+      <div class="actions">
+        <a class="btn primary" href="#work">See the work</a>
+        <a class="btn" href="assets/maulana-imam-malik-cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <dl class="stats">
+        <div><dt>Years with Odoo</dt><dd>3</dd></div>
+        <div><dt>Client systems</dt><dd>7+</dd></div>
+        <div><dt>Odoo versions</dt><dd>16–18</dd></div>
+        <div class="stat-now"><dt>Editions</dt><dd>Community &amp; Enterprise</dd></div>
+      </dl>
+    </section>
+
+    <!-- ───────────── Selected work ───────────── -->
+    <section id="work" class="wrap section" aria-labelledby="work-h">
+      <div class="section-head">
+        <h2 id="work-h">Selected work</h2>
+        <p>Client systems built at PT Ismata Nusantara Abadi. The code belongs to the clients, so this is what each one does and what I built.</p>
+      </div>
+
+      <article class="case featured">
+        <div class="case-meta">
+          <span class="tag">Odoo 18 Enterprise</span>
+          <span>Automotive dealership</span>
+          <span class="when">2025 – 2026</span>
+        </div>
+        <div class="case-body">
+          <div>
+            <p class="client">Kalla Group · BYD</p>
+            <h3>Dealer management system</h3>
+            <p class="summary">Vehicle sales for PT Bumi Hijau Motor, from the first lead through test drive, sales order (SPK), approvals, stock matching and delivery, to the invoice.</p>
+          </div>
+          <ul>
+            <li>A configurable multi-step approval engine: amount-based steps, withdraw and rollback, required reject reasons, and batch approval for C-level.</li>
+            <li>One price calculation shared by CRM and sales orders (unit, registration fee, tax, accessories, custom body, logistics), so the quoted price matches the invoice.</li>
+            <li>Automated “cancel sold”: it creates and reconciles the credit note, returns the delivery and rolls back approvals in one step.</li>
+            <li>Yard management and branch transfers, with guards that stop conflicting operations on the same vehicle.</li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="cases">
+        <article class="case">
+          <div class="case-meta"><span class="tag">Odoo 16</span><span>Healthcare</span><span class="when">2024</span></div>
+          <p class="client">D’Dental Care</p>
+          <h3>Clinic system with national health-data sync</h3>
+          <ul>
+            <li>Integration with SatuSehat, the Ministry of Health’s FHIR API, over OAuth2: patients, practitioners, visits and diagnoses.</li>
+            <li>A tariff engine that splits treatment prices by class, doctor type and branch.</li>
+            <li>Monthly doctor commission, per doctor and branch.</li>
+          </ul>
+        </article>
+
+        <article class="case">
+          <div class="case-meta"><span class="tag">Odoo 17</span><span>Garment</span><span class="when">2024 – 25</span></div>
+          <p class="client">PT Multi Garmentama</p>
+          <h3>REST API and order automation</h3>
+          <ul>
+            <li>A token-authenticated REST API for sales orders, stock transfers, adjustments and returns.</li>
+            <li>Automatic delivery and invoicing after an order is confirmed, with a credit-limit check for wholesale.</li>
+            <li>Garment inventory: shade tracking, variant barcodes, label printing.</li>
+          </ul>
+        </article>
+
+        <article class="case">
+          <div class="case-meta"><span class="tag">Odoo 17</span><span>Media</span><span class="when">2024 – 25</span></div>
+          <p class="client">PT Narasi Media Percaya</p>
+          <h3>Budgets per TV program</h3>
+          <ul>
+            <li>A budget module (days × quantity × episodes × unit price) with reallocation and multi-level approval.</li>
+            <li>Purchase lines checked against the approved budget, plus a three-step PO approval.</li>
+          </ul>
+        </article>
+
+        <article class="case">
+          <div class="case-meta"><span class="tag">Odoo 17</span><span>Energy</span><span class="when">2024</span></div>
+          <p class="client">Jadestone Energy</p>
+          <h3>Preventive maintenance engine</h3>
+          <ul>
+            <li>Maintenance schedules by time, by meter reading, or both, across many assets.</li>
+            <li>A forecast of upcoming maintenance, and automatic work orders, including overdue ones.</li>
+          </ul>
+        </article>
+
+        <article class="case">
+          <div class="case-meta"><span class="tag">Odoo 16</span><span>Distribution</span><span class="when">2024 – 25</span></div>
+          <p class="client">Teguh Jaya</p>
+          <h3>Credit control for a tire distributor</h3>
+          <ul>
+            <li>Credit limits per customer group, with approval when a limit is exceeded.</li>
+            <li>Tire master data, delivery tracking and e-Faktur tax ID checks.</li>
+          </ul>
+        </article>
+
+        <article class="case">
+          <div class="case-meta"><span class="tag">Odoo 16</span><span>Construction</span><span class="when">2024</span></div>
+          <p class="client">a+Plan Architect &amp; Interior</p>
+          <h3>Project costing for a contractor</h3>
+          <ul>
+            <li>Bill-of-quantities (RAB) modules with material takeoff and addendums.</li>
+            <li>Budgeted and actual spending tracked through analytic accounts, plus PDF quotations, invoices and handover documents.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ───────────── Side project ───────────── -->
+    <section id="projects" class="wrap section" aria-labelledby="projects-h">
+      <div class="section-head">
+        <h2 id="projects-h">Side project</h2>
+        <p>Something I build outside client work.</p>
+      </div>
+
+      <div class="projects">
+        <article class="project">
+          <div>
+            <p class="kicker">Python · Ollama · YOLO · Whisper</p>
+            <h4>mini-robot</h4>
+          </div>
+          <p>The brain for a small desktop robot that runs fully locally. It sees through a webcam, talks in English and Indonesian, and moves a simulated body.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ───────────── About ───────────── -->
+    <section id="about" class="wrap section about" aria-labelledby="about-h">
+      <div class="about-text">
+        <h2 id="about-h">About</h2>
+        <p>I started in PHP and backend JavaScript, then spent three years inside Odoo.</p>
+        <p>I like the part where a business rule becomes working software: understanding how a team actually works, then shaping Odoo around it instead of the other way round.</p>
+      </div>
+
+      <div class="path">
+        <h3>Path</h3>
+        <ol>
+          <li><span class="when">2024 – 2026</span><b>Odoo Developer</b><span>PT Ismata Nusantara Abadi · Bekasi</span></li>
+          <li><span class="when">2022</span><b>Backend Developer Intern</b><span>PT Kikastar · REST API, Doku payment gateway</span></li>
+          <li><span class="when">2022</span><b>Backend JavaScript</b><span>Binar Academy · Kampus Merdeka</span></li>
+          <li><span class="when">2021 – 22</span><b>Web Developer</b><span>Digantekno · PHP inspection monitoring system</span></li>
+          <li><span class="when">2019 – 23</span><b>Informatics Engineering</b><span>UNIKOM, Bandung</span></li>
+        </ol>
+
+        <h3>Toolkit</h3>
+        <dl class="toolkit">
+          <dt>Odoo</dt><dd>16 · 17 · 18 · ORM · QWeb · wizards · record rules</dd>
+          <dt>Frontend</dt><dd>JavaScript · TypeScript · React · HTML · CSS · Bootstrap</dd>
+          <dt>Backend</dt><dd>Python · PHP · PostgreSQL · MySQL · Node.js · Express · Laravel</dd>
+          <dt>Integrations</dt><dd>REST · FHIR · OAuth2 · e-Faktur · Doku</dd>
+          <dt>Tools</dt><dd>Git · GitLab · GitHub · Jira · Docker</dd>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ───────────── Contact ───────────── -->
+    <section id="contact" class="contact" aria-labelledby="contact-h">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-h">Need Odoo built around your business? Let’s talk.</h2>
+        <a class="email" href="mailto:maulanaimammalik4@gmail.com">maulanaimammalik4@gmail.com</a>
+        <ul class="links">
+          <li><a href="https://www.linkedin.com/in/maulanaimammalik" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://github.com/maulana01" rel="noopener">GitHub ↗</a></li>
+          <li><a href="assets/maulana-imam-malik-cv.pdf" download>CV (PDF) ↓</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>© 2026 Maulana Imam Malik</span>
+    <a href="#">Back to top ↑</a>
+  </footer>
+</body>
 </html>
