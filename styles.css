@@ -156,7 +156,9 @@ a:hover { color: var(--accent); }
   border: 1px solid var(--line); border-radius: var(--radius);
 }
 .project h4 { font-size: clamp(26px, 3vw, 34px); margin-top: 12px; }
-.project > p { color: var(--muted); font-size: 17px; text-wrap: pretty; }
+.project > p, .project-body > p { color: var(--muted); font-size: 17px; text-wrap: pretty; }
+.project-body > .project-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 16px; font-family: var(--mono); font-size: 13.5px; }
+.project-links a { color: var(--accent); }
 
 /* ── About ──────────────────────────────────────────── */
 .about { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 6vw, 96px); }
